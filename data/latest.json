@@ -1,32 +1,41 @@
 {
-  "generatedAt": "2026-11-22T07:46:47.248Z",
+  "generatedAt": "2026-11-23T08:35:52.209Z",
   "items": [
     {
-      "id": "b57068644904a0ba17ca889c5077350f",
-      "title": "AiDotNet – Comprehensive AI/ML Framework for .NET",
-      "url": "https://github.com/ooples/AiDotNet",
+      "id": "afd55c1aed36ebaebef3ff25c1bff1f8",
+      "title": "Show HN: KradleBench – Multi-agent AI evals in Minecraft",
+      "url": "https://www.kradle.ai?1",
       "source": "Hacker News · AI",
-      "question": "围绕“AiDotNet – Comprehensive AI/ML Framework for .NET”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: KradleBench – Multi-agent AI evals in Minecraft”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 457
+      "hotnessScore": 453
     },
     {
-      "id": "a26151932e152df4a8d5bc64a73f881e",
-      "title": "Ask HN: Printing documents in the age of AI cyberattacks",
-      "url": "https://news.ycombinator.com/item?id=50596012",
+      "id": "084ea5a35442c539982f527e28d89aa0",
+      "title": "Etsy sellers are closing their stores because of its the new AI training policy",
+      "url": "https://www.pcgamer.com/software/ai/etsy-sellers-are-closing-their-stores-in-response-to-the-platforms-new-ai-training-policy/",
       "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: Printing documents in the age of AI cyberattacks”需要重点关注哪些问题？",
+      "question": "围绕“Etsy sellers are closing their stores because of its the new AI training policy”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 450
+      "hotnessScore": 452
     },
     {
-      "id": "bd09dd4987a81953d569ad970e3f4972",
-      "title": "Fley AI Update 1.2v a voice AI assistant",
-      "url": "https://fileknot.io/1f4410ab016d2e4d/FLEY_AI_Setup1.2.exe",
-      "source": "Hacker News · AI",
-      "question": "围绕“Fley AI Update 1.2v a voice AI assistant”需要重点关注哪些问题？",
+      "id": "19f3dabf491023174901d646e533d135",
+      "title": "Sovereign AI and National Security Strategic Investment Fund backing British autonomous defence systems firm",
+      "url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+      "source": "UK Government · AI Regulation Updates",
+      "question": "围绕“Sovereign AI and National Security Strategic Investment Fund backing British autonomous defence systems firm”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 434
+      "hotnessScore": 211
+    },
+    {
+      "id": "0d2bf55b008acc5fcb6ccfed647f92b3",
+      "title": "The problem with the circular AI economy",
+      "url": "https://www.ft.com/content/e49add11-3cc8-4edd-8daa-db8daaf994dd?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“The problem with the circular AI economy”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 205
     },
     {
       "id": "b4be1299bb1d59c759da1fb25b0078d5",
@@ -35,25 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Amazon closes in on $7.5bn deal to buy AI start-up Decart”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 183
-    },
-    {
-      "id": "f958106198fb0a28e8e0d15f93565131",
-      "title": "Anthropic shares slide as tech stocks tumble",
-      "url": "https://www.ft.com/content/c7ad2e0c-efd1-40c2-a5a8-819ced8acf5b?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Anthropic shares slide as tech stocks tumble”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 137
-    },
-    {
-      "id": "a099b57a58c525c073117975f93db7ca",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The most misunderstood graph in AI just got a major update”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 133
+      "hotnessScore": 134
     },
     {
       "id": "a74cd8c27187321f6e2a0849a5597ce3",
@@ -83,13 +74,22 @@
       "hotnessScore": 108
     },
     {
-      "id": "67a56646f256c24546f93b1b1eae9c75",
-      "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-      "url": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The Download: a living liver, a billion-dollar battery deal, and AI hype”需要重点关注哪些问题？",
+      "id": "f958106198fb0a28e8e0d15f93565131",
+      "title": "Anthropic shares slide as tech stocks tumble",
+      "url": "https://www.ft.com/content/c7ad2e0c-efd1-40c2-a5a8-819ced8acf5b?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Anthropic shares slide as tech stocks tumble”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 79
+      "hotnessScore": 87
+    },
+    {
+      "id": "a099b57a58c525c073117975f93db7ca",
+      "title": "The most misunderstood graph in AI just got a major update",
+      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+      "source": "MIT Technology Review",
+      "question": "围绕“The most misunderstood graph in AI just got a major update”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 83
     },
     {
       "id": "fea75d258eb25034d2acea64915f2500",
@@ -99,6 +99,15 @@
       "question": "围绕“Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 74
+    },
+    {
+      "id": "67a56646f256c24546f93b1b1eae9c75",
+      "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
+      "url": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
+      "source": "MIT Technology Review",
+      "question": "围绕“The Download: a living liver, a billion-dollar battery deal, and AI hype”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 68
     }
   ]
 }
