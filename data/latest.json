@@ -1,23 +1,41 @@
 {
-  "generatedAt": "2026-11-24T10:41:34.436Z",
+  "generatedAt": "2026-11-25T09:33:52.693Z",
   "items": [
     {
-      "id": "277c6dbb467ef255a7f3a0176cf13dd6",
-      "title": "Apple Releases New AI Health App",
-      "url": "https://www.macrumors.com/2026/11/16/apple-just-released-a-new-app/",
+      "id": "21caa5333faebb8a678a0ac20c32748c",
+      "title": "Linus Torvalds: \"Tell Your AI Companion to Get Its Act Together\"",
+      "url": "https://www.phoronix.com/news/Linus-Torvalds-EXT4-AI-Big",
       "source": "Hacker News · AI",
-      "question": "围绕“Apple Releases New AI Health App”需要重点关注哪些问题？",
+      "question": "围绕“Linus Torvalds: \"Tell Your AI Companion to Get Its Act Together\"”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 446
+      "hotnessScore": 464
     },
     {
-      "id": "582592985b345bc720013c3cb3c98be4",
-      "title": "NeuralOps Nexus – self-hosted AI teammates that ask before they act",
-      "url": "https://www.neuralopsnexus.ai/",
+      "id": "db77e3ab0356807303c1b07e2af46c58",
+      "title": "AI employees sound alarm: models too powerful to ever release",
+      "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
       "source": "Hacker News · AI",
-      "question": "围绕“NeuralOps Nexus – self-hosted AI teammates that ask before they act”需要重点关注哪些问题？",
+      "question": "围绕“AI employees sound alarm: models too powerful to ever release”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 443
+      "hotnessScore": 461
+    },
+    {
+      "id": "08b0d6d2f9aa5d7d3007556843d6a222",
+      "title": "T3 Code v0.1.11 sends hashed OpenAI and Claude account IDs at first launch",
+      "url": "https://www.everydev.ai/p/tool-t3-code-v0111-sends-hashed-openai-and-claude-account-ids-at-first-launch",
+      "source": "Hacker News · AI",
+      "question": "围绕“T3 Code v0.1.11 sends hashed OpenAI and Claude account IDs at first launch”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 452
+    },
+    {
+      "id": "916dfca56e2d29042d7f569d2395e2fc",
+      "title": "How to Stay Abreast of Compromised Software?",
+      "url": "https://news.ycombinator.com/item?id=50637594",
+      "source": "Hacker News · AI",
+      "question": "围绕“How to Stay Abreast of Compromised Software?”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 449
     },
     {
       "id": "fe53bdeb01f77df1a7dc8586d5abb47d",
@@ -26,7 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“German industrial giants launch trading house for rare earths”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 207
+      "hotnessScore": 161
     },
     {
       "id": "24b741fb018d23464e42b1db237382db",
@@ -35,7 +53,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“The Download: AI’s judgment problem and carbon removal’s crop threat”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 165
+      "hotnessScore": 119
     },
     {
       "id": "0d2bf55b008acc5fcb6ccfed647f92b3",
@@ -44,34 +62,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“The problem with the circular AI economy”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 153
-    },
-    {
-      "id": "a74cd8c27187321f6e2a0849a5597ce3",
-      "title": "Microsoft unveiled Copilot Workspaces at Ignite 2026, plus more AI workplace updates",
-      "url": "https://www.zdnet.com/innovation/microsoft-copilot-workspaces-ignite-2026/",
-      "source": "ZDNET · Artificial Intelligence",
-      "question": "围绕“Microsoft unveiled Copilot Workspaces at Ignite 2026, plus more AI workplace updates”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 116
-    },
-    {
-      "id": "acc1f7a5dc60afa4e81ffa137f7ce788",
-      "title": "Microsoft says its new AI coding model rivals Claude Opus 5.5 at 5% of the cost",
-      "url": "https://www.zdnet.com/innovation/microsoft-ai-coding-model-rivals-claude-opus-5-5-ignite/",
-      "source": "ZDNET · Artificial Intelligence",
-      "question": "围绕“Microsoft says its new AI coding model rivals Claude Opus 5.5 at 5% of the cost”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 108
-    },
-    {
-      "id": "b4be1299bb1d59c759da1fb25b0078d5",
-      "title": "Amazon closes in on $7.5bn deal to buy AI start-up Decart",
-      "url": "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Amazon closes in on $7.5bn deal to buy AI start-up Decart”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 81
+      "hotnessScore": 107
     },
     {
       "id": "fea75d258eb25034d2acea64915f2500",
