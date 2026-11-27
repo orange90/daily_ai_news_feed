@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-11-26T09:10:29.480Z",
+  "generatedAt": "2026-11-27T09:26:59.396Z",
   "items": [
+    {
+      "id": "b17481facb1a9e46c9d79060b1a788e9",
+      "title": "Linus Torvalds: \"Tell Your AI Companion to Get Its Act Together\"",
+      "url": "https://www.phoronix.com/news/Linus-Torvalds-EXT4-AI-Big",
+      "source": "Hacker News · AI",
+      "question": "围绕“Linus Torvalds: \"Tell Your AI Companion to Get Its Act Together\"”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 497
+    },
+    {
+      "id": "81c436001d4ccd53d8d6b3c7be28bb0e",
+      "title": "Omarchy 4.6 Released with More Local AI Integration, Its Own File Manager",
+      "url": "https://www.phoronix.com/news/Omarchy-4.6-Released",
+      "source": "Hacker News · AI",
+      "question": "围绕“Omarchy 4.6 Released with More Local AI Integration, Its Own File Manager”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 475
+    },
+    {
+      "id": "c35f2cd9662f0d5c55129437c3e05c8d",
+      "title": "$140k in debt to Google cloud due to AI token usage. any ideas?",
+      "url": "https://news.ycombinator.com/item?id=50663736",
+      "source": "Hacker News · AI",
+      "question": "围绕“$140k in debt to Google cloud due to AI token usage. any ideas?”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 454
+    },
+    {
+      "id": "0941c78eea003fd35451f30aeb714882",
+      "title": "Feels like AI model dumbed down purposefully",
+      "url": "https://news.ycombinator.com/item?id=50664618",
+      "source": "Hacker News · AI",
+      "question": "围绕“Feels like AI model dumbed down purposefully”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 450
+    },
+    {
+      "id": "85e8583fab077f8186d3f4eca4750be3",
+      "title": "Backlash over AI power costs threatens $67bn NextEra-Dominion deal",
+      "url": "https://www.ft.com/content/1f4095cb-c032-414f-9858-554c8b82b145?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Backlash over AI power costs threatens $67bn NextEra-Dominion deal”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 167
+    },
     {
       "id": "3870faa411d91cf4f4337a78da563779",
       "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
@@ -8,16 +53,7 @@
       "source": "CNBC · Technology",
       "question": "围绕“Beware higher correlation but nab high U.S. credit yields, fund managers say”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 195
-    },
-    {
-      "id": "fe53bdeb01f77df1a7dc8586d5abb47d",
-      "title": "German industrial giants launch trading house for rare earths",
-      "url": "https://www.ft.com/content/bfcb8ee8-97cc-4ef0-8234-3a8da0d3a814?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“German industrial giants launch trading house for rare earths”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 114
+      "hotnessScore": 146
     },
     {
       "id": "24b741fb018d23464e42b1db237382db",
@@ -25,15 +61,6 @@
       "url": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
       "source": "MIT Technology Review",
       "question": "围绕“The Download: AI’s judgment problem and carbon removal’s crop threat”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
-    },
-    {
-      "id": "a099b57a58c525c073117975f93db7ca",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The most misunderstood graph in AI just got a major update”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 64
     }
