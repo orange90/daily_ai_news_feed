@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-11-27T09:26:59.396Z",
+  "generatedAt": "2026-11-28T08:41:13.743Z",
   "items": [
     {
-      "id": "b17481facb1a9e46c9d79060b1a788e9",
-      "title": "Linus Torvalds: \"Tell Your AI Companion to Get Its Act Together\"",
-      "url": "https://www.phoronix.com/news/Linus-Torvalds-EXT4-AI-Big",
+      "id": "397f041c1bc0df1a6fae430dac13a3c4",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
       "source": "Hacker News · AI",
-      "question": "围绕“Linus Torvalds: \"Tell Your AI Companion to Get Its Act Together\"”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: Fleetlayer – Framework for running many AI agents on multiple machines”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 497
+      "hotnessScore": 459
     },
     {
-      "id": "81c436001d4ccd53d8d6b3c7be28bb0e",
-      "title": "Omarchy 4.6 Released with More Local AI Integration, Its Own File Manager",
-      "url": "https://www.phoronix.com/news/Omarchy-4.6-Released",
+      "id": "37937ae54c8bcd44dee10e293521ceb5",
+      "title": "Quick Take: AMD's Helios as a Plug-and-Play AI Appliance Standard",
+      "url": "https://www.microprocessorreport.com/p/quick-take-amds-helios-appliance",
       "source": "Hacker News · AI",
-      "question": "围绕“Omarchy 4.6 Released with More Local AI Integration, Its Own File Manager”需要重点关注哪些问题？",
+      "question": "围绕“Quick Take: AMD's Helios as a Plug-and-Play AI Appliance Standard”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 475
+      "hotnessScore": 451
     },
     {
-      "id": "c35f2cd9662f0d5c55129437c3e05c8d",
-      "title": "$140k in debt to Google cloud due to AI token usage. any ideas?",
-      "url": "https://news.ycombinator.com/item?id=50663736",
-      "source": "Hacker News · AI",
-      "question": "围绕“$140k in debt to Google cloud due to AI token usage. any ideas?”需要重点关注哪些问题？",
+      "id": "d7ad82aa65d72dd1c1cad30d48e9c5b1",
+      "title": "AI and the decryption nightmare",
+      "url": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“AI and the decryption nightmare”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 454
+      "hotnessScore": 179
     },
     {
-      "id": "0941c78eea003fd35451f30aeb714882",
-      "title": "Feels like AI model dumbed down purposefully",
-      "url": "https://news.ycombinator.com/item?id=50664618",
-      "source": "Hacker News · AI",
-      "question": "围绕“Feels like AI model dumbed down purposefully”需要重点关注哪些问题？",
+      "id": "94ec8e3a39b1a3e444259f8b0e4c43a4",
+      "title": "Delaware’s dangerous plan for autonomous AI companies",
+      "url": "https://www.ft.com/content/8b989597-c00b-4839-af3d-a37c1bb14e7e?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Delaware’s dangerous plan for autonomous AI companies”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 450
+      "hotnessScore": 175
     },
     {
       "id": "85e8583fab077f8186d3f4eca4750be3",
@@ -44,7 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Backlash over AI power costs threatens $67bn NextEra-Dominion deal”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 167
+      "hotnessScore": 121
     },
     {
       "id": "3870faa411d91cf4f4337a78da563779",
@@ -53,16 +53,7 @@
       "source": "CNBC · Technology",
       "question": "围绕“Beware higher correlation but nab high U.S. credit yields, fund managers say”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 146
-    },
-    {
-      "id": "24b741fb018d23464e42b1db237382db",
-      "title": "The Download: AI’s judgment problem and carbon removal’s crop threat",
-      "url": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The Download: AI’s judgment problem and carbon removal’s crop threat”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 64
+      "hotnessScore": 100
     }
   ]
 }
