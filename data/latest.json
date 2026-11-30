@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-11-29T08:19:42.206Z",
+  "generatedAt": "2026-11-30T09:28:31.870Z",
   "items": [
+    {
+      "id": "5d22f8e5446bf3ac845e212a2c6e8a86",
+      "title": "Europe’s business schools race to catch up on AI",
+      "url": "https://www.ft.com/content/3c5f164a-98e2-4fcc-b449-95ef16dea93a?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Europe’s business schools race to catch up on AI”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 202
+    },
     {
       "id": "9fad1dccd2b2f37b575d49ee55085382",
       "title": "AI disruption prompts US law firms to delay private equity deals",
@@ -8,16 +17,16 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“AI disruption prompts US law firms to delay private equity deals”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 209
+      "hotnessScore": 159
     },
     {
       "id": "60f677e73e3b308e9f696ee049d9c473",
-      "title": "Businesses are embracing AI — the UK hopes its economy will feel the benefit",
+      "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
       "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
       "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Businesses are embracing AI — the UK hopes its economy will feel the benefit”需要重点关注哪些问题？",
+      "question": "围绕“‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 205
+      "hotnessScore": 155
     },
     {
       "id": "d7ad82aa65d72dd1c1cad30d48e9c5b1",
@@ -26,7 +35,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“AI and the decryption nightmare”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 132
+      "hotnessScore": 82
     },
     {
       "id": "94ec8e3a39b1a3e444259f8b0e4c43a4",
@@ -35,7 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Delaware’s dangerous plan for autonomous AI companies”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 127
+      "hotnessScore": 77
     },
     {
       "id": "85e8583fab077f8186d3f4eca4750be3",
@@ -44,7 +53,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Backlash over AI power costs threatens $67bn NextEra-Dominion deal”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 73
+      "hotnessScore": 68
     },
     {
       "id": "3870faa411d91cf4f4337a78da563779",
