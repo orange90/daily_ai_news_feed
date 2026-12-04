@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-02T22:24:11.830Z",
+  "generatedAt": "2026-12-04T01:45:26.765Z",
   "items": [
+    {
+      "id": "bdc29527e2008de425acb218eea63dde",
+      "title": "What Bill Gates Expects from AI",
+      "url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
+      "source": "Hacker News · AI",
+      "question": "围绕“What Bill Gates Expects from AI”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 457
+    },
+    {
+      "id": "3ebba8093f5d0d5f5cefd475c8f7e000",
+      "title": "Show HN: Collect and triage feedback from users and AI agents",
+      "url": "https://mostlovedproduct.com/",
+      "source": "Hacker News · AI",
+      "question": "围绕“Show HN: Collect and triage feedback from users and AI agents”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 452
+    },
     {
       "id": "4eeb317d420b739111fc907ce0b7489b",
       "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’",
@@ -8,16 +26,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 193
-    },
-    {
-      "id": "00e0dc332f55ff8bbf94748c2e20a0ad",
-      "title": "BlackRock turns bullish on US stocks following tech sell-off",
-      "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“BlackRock turns bullish on US stocks following tech sell-off”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 163
+      "hotnessScore": 138
     },
     {
       "id": "8c130ec0ab863ff48e6c0fc03efde03c",
@@ -26,34 +35,16 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 140
+      "hotnessScore": 112
     },
     {
-      "id": "2c3eb79c515cd9c54068254f87f85a3f",
-      "title": "OpenAI investor doubts grow over valuation and cash needs",
-      "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+      "id": "00e0dc332f55ff8bbf94748c2e20a0ad",
+      "title": "BlackRock turns bullish on US stocks following tech sell-off",
+      "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
       "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“OpenAI investor doubts grow over valuation and cash needs”需要重点关注哪些问题？",
+      "question": "围绕“BlackRock turns bullish on US stocks following tech sell-off”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 129
-    },
-    {
-      "id": "a929005a6e933534f29d28a92617f2eb",
-      "title": "Accenture buys majority stake in Volkswagen-backed engineering group",
-      "url": "https://www.ft.com/content/fadfdf44-69c4-40e7-8bc5-5b2c92166490?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Accenture buys majority stake in Volkswagen-backed engineering group”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 113
-    },
-    {
-      "id": "3870faa411d91cf4f4337a78da563779",
-      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-      "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "source": "CNBC · Technology",
-      "question": "围绕“Beware higher correlation but nab high U.S. credit yields, fund managers say”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 58
+      "hotnessScore": 109
     }
   ]
 }
