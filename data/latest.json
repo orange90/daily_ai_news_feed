@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-04T01:45:26.765Z",
+  "generatedAt": "2026-12-05T08:47:44.281Z",
   "items": [
     {
-      "id": "bdc29527e2008de425acb218eea63dde",
-      "title": "What Bill Gates Expects from AI",
-      "url": "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
+      "id": "eeda3aa0aec25ecd9076f7d1f9b7a1ab",
+      "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
+      "url": "https://www.reuters.com/legal/litigation/texas-supreme-court-says-state-law-allows-ai-generated-deposition-transcripts-2026-12-04/",
       "source": "Hacker News · AI",
-      "question": "围绕“What Bill Gates Expects from AI”需要重点关注哪些问题？",
+      "question": "围绕“Texas Supreme Court says state law allows AI-generated deposition transcripts”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 457
     },
     {
-      "id": "3ebba8093f5d0d5f5cefd475c8f7e000",
-      "title": "Show HN: Collect and triage feedback from users and AI agents",
-      "url": "https://mostlovedproduct.com/",
+      "id": "b62dfce08460e37b00e132a2f0994032",
+      "title": "Bill Gates Warns Many Jobs Will Disappear Permanently as He Urges AI Risk Action",
+      "url": "https://www.ibtimes.co.uk/bill-gates-ai-job-loss-congress-policy-1836791",
       "source": "Hacker News · AI",
-      "question": "围绕“Show HN: Collect and triage feedback from users and AI agents”需要重点关注哪些问题？",
+      "question": "围绕“Bill Gates Warns Many Jobs Will Disappear Permanently as He Urges AI Risk Action”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 452
+      "hotnessScore": 455
     },
     {
-      "id": "4eeb317d420b739111fc907ce0b7489b",
-      "title": "Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’",
-      "url": "https://www.ft.com/content/0a5bd700-31c4-43a3-9dbb-b2a6ee0dfcfb?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’”需要重点关注哪些问题？",
+      "id": "e083bf14f565c5d18293d283c1b893df",
+      "title": "Show HN: Weft – A Harness for Creating",
+      "url": "https://weft.zip",
+      "source": "Hacker News · AI",
+      "question": "围绕“Show HN: Weft – A Harness for Creating”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 138
+      "hotnessScore": 446
     },
     {
       "id": "8c130ec0ab863ff48e6c0fc03efde03c",
@@ -36,15 +36,6 @@
       "question": "围绕“Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 112
-    },
-    {
-      "id": "00e0dc332f55ff8bbf94748c2e20a0ad",
-      "title": "BlackRock turns bullish on US stocks following tech sell-off",
-      "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“BlackRock turns bullish on US stocks following tech sell-off”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 109
     }
   ]
 }
