@@ -1,32 +1,23 @@
 {
-  "generatedAt": "2026-12-05T08:47:44.281Z",
+  "generatedAt": "2026-12-06T08:33:41.443Z",
   "items": [
     {
-      "id": "eeda3aa0aec25ecd9076f7d1f9b7a1ab",
-      "title": "Texas Supreme Court says state law allows AI-generated deposition transcripts",
-      "url": "https://www.reuters.com/legal/litigation/texas-supreme-court-says-state-law-allows-ai-generated-deposition-transcripts-2026-12-04/",
+      "id": "1f7e44f866499e4ca52c7b909643f06e",
+      "title": "Ask HN: Are PRs still the right way to review AI written code?",
+      "url": "https://news.ycombinator.com/item?id=50780860",
       "source": "Hacker News · AI",
-      "question": "围绕“Texas Supreme Court says state law allows AI-generated deposition transcripts”需要重点关注哪些问题？",
+      "question": "围绕“Ask HN: Are PRs still the right way to review AI written code?”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 457
+      "hotnessScore": 481
     },
     {
-      "id": "b62dfce08460e37b00e132a2f0994032",
-      "title": "Bill Gates Warns Many Jobs Will Disappear Permanently as He Urges AI Risk Action",
-      "url": "https://www.ibtimes.co.uk/bill-gates-ai-job-loss-congress-policy-1836791",
+      "id": "90c016984f0a91ce9efd9dcc97074624",
+      "title": "FreeBSD 15.2 Release Delayed Due to AI-Driven Security Advisories",
+      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
       "source": "Hacker News · AI",
-      "question": "围绕“Bill Gates Warns Many Jobs Will Disappear Permanently as He Urges AI Risk Action”需要重点关注哪些问题？",
+      "question": "围绕“FreeBSD 15.2 Release Delayed Due to AI-Driven Security Advisories”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 455
-    },
-    {
-      "id": "e083bf14f565c5d18293d283c1b893df",
-      "title": "Show HN: Weft – A Harness for Creating",
-      "url": "https://weft.zip",
-      "source": "Hacker News · AI",
-      "question": "围绕“Show HN: Weft – A Harness for Creating”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 446
+      "hotnessScore": 452
     },
     {
       "id": "8c130ec0ab863ff48e6c0fc03efde03c",
