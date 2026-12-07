@@ -1,23 +1,41 @@
 {
-  "generatedAt": "2026-12-06T08:33:41.443Z",
+  "generatedAt": "2026-12-07T09:27:37.246Z",
   "items": [
     {
-      "id": "1f7e44f866499e4ca52c7b909643f06e",
-      "title": "Ask HN: Are PRs still the right way to review AI written code?",
-      "url": "https://news.ycombinator.com/item?id=50780860",
+      "id": "5b73f16988b02efac39fcdc0b40bcd80",
+      "title": "Linux 7.4-Rc6 Released with Plenty More AI Bug Fixes",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc6",
       "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: Are PRs still the right way to review AI written code?”需要重点关注哪些问题？",
+      "question": "围绕“Linux 7.4-Rc6 Released with Plenty More AI Bug Fixes”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 481
+      "hotnessScore": 449
     },
     {
-      "id": "90c016984f0a91ce9efd9dcc97074624",
-      "title": "FreeBSD 15.2 Release Delayed Due to AI-Driven Security Advisories",
-      "url": "https://www.phoronix.com/news/FreeBSD-15.2-RC2",
+      "id": "82624d4ceebee42460a51473874d1edb",
+      "title": "Show HN: EU AI Act Article 50(2) marking checks, run locally in the browser",
+      "url": "https://derbaroser-eng.github.io/art50-marking/",
       "source": "Hacker News · AI",
-      "question": "围绕“FreeBSD 15.2 Release Delayed Due to AI-Driven Security Advisories”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: EU AI Act Article 50(2) marking checks, run locally in the browser”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 452
+      "hotnessScore": 442
+    },
+    {
+      "id": "4c2f7679c757588a04c6a6b22a6d1160",
+      "title": "Will AI kill the fine art of bank dealmaking?",
+      "url": "https://www.ft.com/content/5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Will AI kill the fine art of bank dealmaking?”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 207
+    },
+    {
+      "id": "27ea1851b7a52203f8e704a053929ccd",
+      "title": "UK business secretary rejects calls to regulate frontier AI models",
+      "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“UK business secretary rejects calls to regulate frontier AI models”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 177
     },
     {
       "id": "8c130ec0ab863ff48e6c0fc03efde03c",
