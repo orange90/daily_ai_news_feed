@@ -1,86 +1,50 @@
 {
-  "generatedAt": "2026-12-08T11:39:37.141Z",
+  "generatedAt": "2026-12-09T12:21:51.279Z",
   "items": [
     {
-      "id": "2ae6e75d0e3e9ef7d7d8b6acb29b2323",
-      "title": "AI circular financing, mapped: is there an AI bubble?",
-      "url": "https://ai-circular-economy.com/",
+      "id": "0d42a04ed508551d796255cda7f96704",
+      "title": "Guess WHO reinvents integration for AI: fewer tokens, faster calls, less compute",
+      "url": "https://graftcode.com",
       "source": "Hacker News · AI",
-      "question": "围绕“AI circular financing, mapped: is there an AI bubble?”需要重点关注哪些问题？",
+      "question": "围绕“Guess WHO reinvents integration for AI: fewer tokens, faster calls, less compute”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 594
+      "hotnessScore": 446
     },
     {
-      "id": "421be4a5191d0a4daecc154aaee0f82a",
-      "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "id": "578f325cd513e2b885880df1b57affeb",
+      "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
+      "url": "https://jaz-lang.ai/",
       "source": "Hacker News · AI",
-      "question": "围绕“Nvidia's deal with Beijing regulators helped Chinese AI labs catch up”需要重点关注哪些问题？",
+      "question": "围绕“JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 477
+      "hotnessScore": 437
     },
     {
-      "id": "2b95c4bc106f9e12bb204b5a878cbda6",
-      "title": "Governance Kit – Open-source EU AI Act skills for any AI assistant",
-      "url": "https://github.com/MartinZ17/governance-kit",
+      "id": "3c108e230951054c86e99966dc59a3bc",
+      "title": "Show HN: NoCompiler – Let AI optimize binaries directly, verified in Lean 4",
+      "url": "https://nocompiler.dev/",
       "source": "Hacker News · AI",
-      "question": "围绕“Governance Kit – Open-source EU AI Act skills for any AI assistant”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: NoCompiler – Let AI optimize binaries directly, verified in Lean 4”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 457
+      "hotnessScore": 434
     },
     {
-      "id": "ee3cedd480a2087cb7f465390da4f37f",
-      "title": "PostmarketOS/Nura No-AI policy is a mistake",
-      "url": "https://befinitiv.wordpress.com/2026/12/05/postmarketos-nura-no-ai-policy-is-a-mistake/",
-      "source": "Hacker News · AI",
-      "question": "围绕“PostmarketOS/Nura No-AI policy is a mistake”需要重点关注哪些问题？",
+      "id": "71f50f0e6476c5101f991be7c89de90d",
+      "title": "Nscale ditches $1.65bn acquisition to shore up finances",
+      "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Nscale ditches $1.65bn acquisition to shore up finances”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 455
+      "hotnessScore": 208
     },
     {
-      "id": "3c8d1d4d5fea10ab0d9d38de35428b32",
-      "title": "Support of prediction, forecasting, analytical questions",
-      "url": "https://news.ycombinator.com/item?id=50805977",
-      "source": "Hacker News · AI",
-      "question": "围绕“Support of prediction, forecasting, analytical questions”需要重点关注哪些问题？",
+      "id": "f5f209833304d839181edfb47da8d696",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "question": "围绕“The creator of Pokémon Go has built an AI model that mirrors the real world”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 454
-    },
-    {
-      "id": "9eb46fcc2b2a9a6e994205800c23da91",
-      "title": "Ask HN: How to deal with AIs that pretend to be humans?",
-      "url": "https://news.ycombinator.com/item?id=50805391",
-      "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: How to deal with AIs that pretend to be humans?”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 447
-    },
-    {
-      "id": "7691b810d61cc9fc5835781b81bb6923",
-      "title": "Ask HN: Would you bother with a CRM integration in 2026 on a new build?",
-      "url": "https://news.ycombinator.com/item?id=50804304",
-      "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: Would you bother with a CRM integration in 2026 on a new build?”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 441
-    },
-    {
-      "id": "c869870233455aae1788a23f22080514",
-      "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
-      "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
-      "source": "UK Government · AI Regulation Updates",
-      "question": "围绕“Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 212
-    },
-    {
-      "id": "e543d5098602def6b04a259bed4c0a96",
-      "title": "Over £300 million of investment delivered in six months to reindustrialise Britain through advanced computing hardware",
-      "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
-      "source": "UK Government · AI Regulation Updates",
-      "question": "围绕“Over £300 million of investment delivered in six months to reindustrialise Britain through advanced computing hardware”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 189
+      "hotnessScore": 177
     },
     {
       "id": "4c2f7679c757588a04c6a6b22a6d1160",
@@ -89,7 +53,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Will AI kill the fine art of bank dealmaking?”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 155
+      "hotnessScore": 105
     },
     {
       "id": "27ea1851b7a52203f8e704a053929ccd",
@@ -98,7 +62,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“UK business secretary rejects calls to regulate frontier AI models”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 124
+      "hotnessScore": 75
     }
   ]
 }
