@@ -1,32 +1,86 @@
 {
-  "generatedAt": "2026-12-09T12:21:51.279Z",
+  "generatedAt": "2026-12-10T15:02:24.727Z",
   "items": [
     {
-      "id": "0d42a04ed508551d796255cda7f96704",
-      "title": "Guess WHO reinvents integration for AI: fewer tokens, faster calls, less compute",
-      "url": "https://graftcode.com",
+      "id": "c0f1b42103c732cdef582b067bf9321f",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "source": "Hacker News · AI",
-      "question": "围绕“Guess WHO reinvents integration for AI: fewer tokens, faster calls, less compute”需要重点关注哪些问题？",
+      "question": "围绕“A bill to provide for federal oversight of frontier AI [pdf]”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 446
+      "hotnessScore": 1602
     },
     {
-      "id": "578f325cd513e2b885880df1b57affeb",
-      "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
-      "url": "https://jaz-lang.ai/",
+      "id": "8074d65de9cb632833419a1eb81ceb54",
+      "title": "Bipartisan bill would require KYC checks for users of open-weight AI models",
+      "url": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/",
       "source": "Hacker News · AI",
-      "question": "围绕“JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents”需要重点关注哪些问题？",
+      "question": "围绕“Bipartisan bill would require KYC checks for users of open-weight AI models”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 437
+      "hotnessScore": 464
     },
     {
-      "id": "3c108e230951054c86e99966dc59a3bc",
-      "title": "Show HN: NoCompiler – Let AI optimize binaries directly, verified in Lean 4",
-      "url": "https://nocompiler.dev/",
+      "id": "987a9a6f48640a86516ac441328c7483",
+      "title": "Show HN: Doppel AI – Personal Branding as a Software",
+      "url": "https://www.doppelai.co",
       "source": "Hacker News · AI",
-      "question": "围绕“Show HN: NoCompiler – Let AI optimize binaries directly, verified in Lean 4”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: Doppel AI – Personal Branding as a Software”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 434
+      "hotnessScore": 443
+    },
+    {
+      "id": "75e04683d830a0fb43092d278bc7c454",
+      "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+      "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93",
+      "source": "Hacker News · AI",
+      "question": "围绕“Apollo chief warns Nvidia turmoil could undermine AI investment boom”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 436
+    },
+    {
+      "id": "66c08f1312ee40a8e608c382a407bf7d",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source": "MIT Technology Review",
+      "question": "围绕“The Download: An AI doomsday forecast and the end of gas stations”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 212
+    },
+    {
+      "id": "63ca155a78198681bd8815e9de237efd",
+      "title": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+      "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+      "source": "UK Government · AI Regulation Updates",
+      "question": "围绕“Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 210
+    },
+    {
+      "id": "5e9d015e3b569eea42aed0f927796fa3",
+      "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+      "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Apollo chief warns Nvidia turmoil could undermine AI investment boom”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 169
+    },
+    {
+      "id": "c0a23b2bd366e2db0dd1ed25c671c1b1",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "question": "围绕“A landmark report forecast AI doom by 2030. We checked if it’s on track”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 168
+    },
+    {
+      "id": "2e31c33af12cca0285b1ad55a9055a16",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "source": "MIT Technology Review",
+      "question": "围绕“The Download: AI maps the world, and reverse game theory”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 164
     },
     {
       "id": "71f50f0e6476c5101f991be7c89de90d",
@@ -35,7 +89,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Nscale ditches $1.65bn acquisition to shore up finances”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 208
+      "hotnessScore": 154
     },
     {
       "id": "f5f209833304d839181edfb47da8d696",
@@ -44,25 +98,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“The creator of Pokémon Go has built an AI model that mirrors the real world”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 177
-    },
-    {
-      "id": "4c2f7679c757588a04c6a6b22a6d1160",
-      "title": "Will AI kill the fine art of bank dealmaking?",
-      "url": "https://www.ft.com/content/5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Will AI kill the fine art of bank dealmaking?”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 105
-    },
-    {
-      "id": "27ea1851b7a52203f8e704a053929ccd",
-      "title": "UK business secretary rejects calls to regulate frontier AI models",
-      "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“UK business secretary rejects calls to regulate frontier AI models”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 75
+      "hotnessScore": 124
     }
   ]
 }
