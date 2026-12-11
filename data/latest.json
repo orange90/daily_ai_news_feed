@@ -1,41 +1,32 @@
 {
-  "generatedAt": "2026-12-10T15:02:24.727Z",
+  "generatedAt": "2026-12-11T16:04:38.095Z",
   "items": [
     {
-      "id": "c0f1b42103c732cdef582b067bf9321f",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "source": "Hacker News · AI",
-      "question": "围绕“A bill to provide for federal oversight of frontier AI [pdf]”需要重点关注哪些问题？",
+      "id": "1227aa134509f3c3f3a367c3eb774777",
+      "title": "UK seeks Trump’s support for ‘embedded’ AI oversight",
+      "url": "https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“UK seeks Trump’s support for ‘embedded’ AI oversight”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 1602
+      "hotnessScore": 194
     },
     {
-      "id": "8074d65de9cb632833419a1eb81ceb54",
-      "title": "Bipartisan bill would require KYC checks for users of open-weight AI models",
-      "url": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/",
-      "source": "Hacker News · AI",
-      "question": "围绕“Bipartisan bill would require KYC checks for users of open-weight AI models”需要重点关注哪些问题？",
+      "id": "6581074511c4eb7b2caa5a40756ebcd7",
+      "title": "Law firms jostle in AI arms race",
+      "url": "https://www.ft.com/content/e0301d99-21ad-4fbd-9a9a-59607b737c3c?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Law firms jostle in AI arms race”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 464
+      "hotnessScore": 194
     },
     {
-      "id": "987a9a6f48640a86516ac441328c7483",
-      "title": "Show HN: Doppel AI – Personal Branding as a Software",
-      "url": "https://www.doppelai.co",
-      "source": "Hacker News · AI",
-      "question": "围绕“Show HN: Doppel AI – Personal Branding as a Software”需要重点关注哪些问题？",
+      "id": "8bbebdccb96d091dc9e9c4c987589858",
+      "title": "Hyperscale by Paris Marx — the unquenchable thirst of the AI boom",
+      "url": "https://www.ft.com/content/fb02dc4c-8093-4375-89c4-3c250e443088",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Hyperscale by Paris Marx — the unquenchable thirst of the AI boom”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 443
-    },
-    {
-      "id": "75e04683d830a0fb43092d278bc7c454",
-      "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
-      "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93",
-      "source": "Hacker News · AI",
-      "question": "围绕“Apollo chief warns Nvidia turmoil could undermine AI investment boom”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 436
+      "hotnessScore": 166
     },
     {
       "id": "66c08f1312ee40a8e608c382a407bf7d",
@@ -44,16 +35,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“The Download: An AI doomsday forecast and the end of gas stations”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 212
-    },
-    {
-      "id": "63ca155a78198681bd8815e9de237efd",
-      "title": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
-      "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
-      "source": "UK Government · AI Regulation Updates",
-      "question": "围绕“Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 210
+      "hotnessScore": 162
     },
     {
       "id": "5e9d015e3b569eea42aed0f927796fa3",
@@ -62,7 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Apollo chief warns Nvidia turmoil could undermine AI investment boom”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 169
+      "hotnessScore": 119
     },
     {
       "id": "c0a23b2bd366e2db0dd1ed25c671c1b1",
@@ -71,7 +53,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“A landmark report forecast AI doom by 2030. We checked if it’s on track”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 168
+      "hotnessScore": 118
     },
     {
       "id": "2e31c33af12cca0285b1ad55a9055a16",
@@ -80,16 +62,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“The Download: AI maps the world, and reverse game theory”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 164
-    },
-    {
-      "id": "71f50f0e6476c5101f991be7c89de90d",
-      "title": "Nscale ditches $1.65bn acquisition to shore up finances",
-      "url": "https://www.ft.com/content/89758dcf-d8c8-4071-94d9-2be101c3eaee?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Nscale ditches $1.65bn acquisition to shore up finances”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 154
+      "hotnessScore": 114
     },
     {
       "id": "f5f209833304d839181edfb47da8d696",
@@ -98,7 +71,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“The creator of Pokémon Go has built an AI model that mirrors the real world”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 124
+      "hotnessScore": 74
     }
   ]
 }
