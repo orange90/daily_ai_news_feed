@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-11T16:04:38.095Z",
+  "generatedAt": "2026-12-12T15:21:51.198Z",
   "items": [
+    {
+      "id": "ce1bcedf9d25f64944b5e32aa2b48c61",
+      "title": "Show HN: Agent-hardware – Virtual peripherals for AI agents",
+      "url": "https://github.com/gkurt/agent-hardware",
+      "source": "Hacker News · AI",
+      "question": "围绕“Show HN: Agent-hardware – Virtual peripherals for AI agents”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 460
+    },
+    {
+      "id": "5c303bff2e760c7d4cfc993cbffd3011",
+      "title": "Anthropic upgrades 'catastrophic risk' assessment for AI",
+      "url": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html",
+      "source": "Hacker News · AI",
+      "question": "围绕“Anthropic upgrades 'catastrophic risk' assessment for AI”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 457
+    },
+    {
+      "id": "caf1cdef39b64119a99869ff68349e5e",
+      "title": "Darkmatter",
+      "url": "https://news.ycombinator.com/item?id=50865303",
+      "source": "Hacker News · AI",
+      "question": "围绕“Darkmatter”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 457
+    },
+    {
+      "id": "8f13b41640a04b18114187dcd770169c",
+      "title": "Show HN: Unveil–Making your project public for the first time, with your AI",
+      "url": "https://github.com/breaktheready/unveil",
+      "source": "Hacker News · AI",
+      "question": "围绕“Show HN: Unveil–Making your project public for the first time, with your AI”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 456
+    },
     {
       "id": "1227aa134509f3c3f3a367c3eb774777",
       "title": "UK seeks Trump’s support for ‘embedded’ AI oversight",
@@ -8,7 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“UK seeks Trump’s support for ‘embedded’ AI oversight”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 194
+      "hotnessScore": 147
     },
     {
       "id": "6581074511c4eb7b2caa5a40756ebcd7",
@@ -17,7 +53,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Law firms jostle in AI arms race”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 194
+      "hotnessScore": 147
     },
     {
       "id": "8bbebdccb96d091dc9e9c4c987589858",
@@ -26,7 +62,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Hyperscale by Paris Marx — the unquenchable thirst of the AI boom”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 166
+      "hotnessScore": 119
     },
     {
       "id": "66c08f1312ee40a8e608c382a407bf7d",
@@ -35,16 +71,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“The Download: An AI doomsday forecast and the end of gas stations”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 162
-    },
-    {
-      "id": "5e9d015e3b569eea42aed0f927796fa3",
-      "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
-      "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Apollo chief warns Nvidia turmoil could undermine AI investment boom”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 119
+      "hotnessScore": 116
     },
     {
       "id": "c0a23b2bd366e2db0dd1ed25c671c1b1",
@@ -53,7 +80,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“A landmark report forecast AI doom by 2030. We checked if it’s on track”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 118
+      "hotnessScore": 72
     },
     {
       "id": "2e31c33af12cca0285b1ad55a9055a16",
@@ -62,16 +89,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“The Download: AI maps the world, and reverse game theory”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 114
-    },
-    {
-      "id": "f5f209833304d839181edfb47da8d696",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The creator of Pokémon Go has built an AI model that mirrors the real world”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 74
+      "hotnessScore": 72
     }
   ]
 }
