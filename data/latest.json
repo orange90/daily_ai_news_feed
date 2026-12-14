@@ -1,6 +1,87 @@
 {
-  "generatedAt": "2026-12-13T14:09:05.195Z",
+  "generatedAt": "2026-12-14T15:16:35.873Z",
   "items": [
+    {
+      "id": "33361910ad90877f7cc909b0112d641f",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "source": "Hacker News · AI",
+      "question": "围绕“Ask HN: How do you deal with AI anxiety?”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 529
+    },
+    {
+      "id": "2c72d8e1bdfc7cacc8ae8b5184197679",
+      "title": "Rant HN: How are people okay/supportive of obviously vibe written slop?",
+      "url": "https://news.ycombinator.com/item?id=50886253",
+      "source": "Hacker News · AI",
+      "question": "围绕“Rant HN: How are people okay/supportive of obviously vibe written slop?”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 469
+    },
+    {
+      "id": "e307e93453aea61a5a3bd192ff1f73e3",
+      "title": "Why the Investment Case for AI Is on Shaky Ground",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
+      "source": "Hacker News · AI",
+      "question": "围绕“Why the Investment Case for AI Is on Shaky Ground”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 459
+    },
+    {
+      "id": "fa9ad2f070e366412016210260a73b40",
+      "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
+      "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/",
+      "source": "Hacker News · AI",
+      "question": "围绕“Apple Reportedly Planning Major AI Server Upgrade in 2027”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 446
+    },
+    {
+      "id": "955d1530e94ff68fd33f97a893e161ec",
+      "title": "AI R&D Risk Update: December 2026 [pdf]",
+      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+      "source": "Hacker News · AI",
+      "question": "围绕“AI R&D Risk Update: December 2026 [pdf]”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 442
+    },
+    {
+      "id": "a9700a852fda5af836c5a4f0311cc67e",
+      "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
+      "url": "https://aslo.dev/",
+      "source": "Hacker News · AI",
+      "question": "围绕“Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 437
+    },
+    {
+      "id": "f9f8727f19b387a14b30bcb8cbf80f20",
+      "title": "Samsung considers $226M investment in AI chip firm Rebellions: sources",
+      "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+      "source": "Hacker News · AI",
+      "question": "围绕“Samsung considers $226M investment in AI chip firm Rebellions: sources”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 429
+    },
+    {
+      "id": "34b9d890029e076264e9e914bddb6c30",
+      "title": "The people who really write the rules on AI",
+      "url": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“The people who really write the rules on AI”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 195
+    },
+    {
+      "id": "cf230ec3e0813203dd4ff544667b8065",
+      "title": "SoftBank bet the house on AI. Now its gamble is under threat",
+      "url": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“SoftBank bet the house on AI. Now its gamble is under threat”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 191
+    },
     {
       "id": "1227aa134509f3c3f3a367c3eb774777",
       "title": "UK seeks Trump’s support for ‘embedded’ AI oversight",
@@ -8,7 +89,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“UK seeks Trump’s support for ‘embedded’ AI oversight”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 102
+      "hotnessScore": 72
     },
     {
       "id": "6581074511c4eb7b2caa5a40756ebcd7",
@@ -17,16 +98,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Law firms jostle in AI arms race”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 102
-    },
-    {
-      "id": "8bbebdccb96d091dc9e9c4c987589858",
-      "title": "Hyperscale by Paris Marx — the unquenchable thirst of the AI boom",
-      "url": "https://www.ft.com/content/fb02dc4c-8093-4375-89c4-3c250e443088",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Hyperscale by Paris Marx — the unquenchable thirst of the AI boom”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 74
+      "hotnessScore": 72
     },
     {
       "id": "66c08f1312ee40a8e608c382a407bf7d",
@@ -43,15 +115,6 @@
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "source": "MIT Technology Review",
       "question": "围绕“A landmark report forecast AI doom by 2030. We checked if it’s on track”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
-    },
-    {
-      "id": "2e31c33af12cca0285b1ad55a9055a16",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The Download: AI maps the world, and reverse game theory”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 72
     }
