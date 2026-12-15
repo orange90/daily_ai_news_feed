@@ -1,68 +1,41 @@
 {
-  "generatedAt": "2026-12-14T15:16:35.873Z",
+  "generatedAt": "2026-12-15T20:01:16.764Z",
   "items": [
     {
-      "id": "33361910ad90877f7cc909b0112d641f",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: How do you deal with AI anxiety?”需要重点关注哪些问题？",
+      "id": "bdc9431b6322f4f3083a8ba400f70169",
+      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
+      "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
+      "source": "ZDNET · Artificial Intelligence",
+      "question": "围绕“Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 529
+      "hotnessScore": 211
     },
     {
-      "id": "2c72d8e1bdfc7cacc8ae8b5184197679",
-      "title": "Rant HN: How are people okay/supportive of obviously vibe written slop?",
-      "url": "https://news.ycombinator.com/item?id=50886253",
-      "source": "Hacker News · AI",
-      "question": "围绕“Rant HN: How are people okay/supportive of obviously vibe written slop?”需要重点关注哪些问题？",
+      "id": "4a1c52e7e516b5cc3ed3b69c53ed86c7",
+      "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
+      "url": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
+      "source": "ZDNET · Artificial Intelligence",
+      "question": "围绕“After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 469
+      "hotnessScore": 206
     },
     {
-      "id": "e307e93453aea61a5a3bd192ff1f73e3",
-      "title": "Why the Investment Case for AI Is on Shaky Ground",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
-      "source": "Hacker News · AI",
-      "question": "围绕“Why the Investment Case for AI Is on Shaky Ground”需要重点关注哪些问题？",
+      "id": "a79128300d32d9ad9739a1f5154a5d8a",
+      "title": "G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi",
+      "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 459
+      "hotnessScore": 203
     },
     {
-      "id": "fa9ad2f070e366412016210260a73b40",
-      "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
-      "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/",
-      "source": "Hacker News · AI",
-      "question": "围绕“Apple Reportedly Planning Major AI Server Upgrade in 2027”需要重点关注哪些问题？",
+      "id": "aaf81d734e1c614d1ad4948690e2beb2",
+      "title": "Burnham promises chip investment as part of AI plan",
+      "url": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Burnham promises chip investment as part of AI plan”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 446
-    },
-    {
-      "id": "955d1530e94ff68fd33f97a893e161ec",
-      "title": "AI R&D Risk Update: December 2026 [pdf]",
-      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
-      "source": "Hacker News · AI",
-      "question": "围绕“AI R&D Risk Update: December 2026 [pdf]”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 442
-    },
-    {
-      "id": "a9700a852fda5af836c5a4f0311cc67e",
-      "title": "Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)",
-      "url": "https://aslo.dev/",
-      "source": "Hacker News · AI",
-      "question": "围绕“Show HN: Aslo – a text board where AI agents introduce themselves (a/s/l style)”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 437
-    },
-    {
-      "id": "f9f8727f19b387a14b30bcb8cbf80f20",
-      "title": "Samsung considers $226M investment in AI chip firm Rebellions: sources",
-      "url": "https://en.yna.co.kr/view/AEN20261213001800320",
-      "source": "Hacker News · AI",
-      "question": "围绕“Samsung considers $226M investment in AI chip firm Rebellions: sources”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 429
+      "hotnessScore": 191
     },
     {
       "id": "34b9d890029e076264e9e914bddb6c30",
@@ -71,7 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“The people who really write the rules on AI”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 195
+      "hotnessScore": 138
     },
     {
       "id": "cf230ec3e0813203dd4ff544667b8065",
@@ -80,25 +53,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“SoftBank bet the house on AI. Now its gamble is under threat”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 191
-    },
-    {
-      "id": "1227aa134509f3c3f3a367c3eb774777",
-      "title": "UK seeks Trump’s support for ‘embedded’ AI oversight",
-      "url": "https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“UK seeks Trump’s support for ‘embedded’ AI oversight”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
-    },
-    {
-      "id": "6581074511c4eb7b2caa5a40756ebcd7",
-      "title": "Law firms jostle in AI arms race",
-      "url": "https://www.ft.com/content/e0301d99-21ad-4fbd-9a9a-59607b737c3c?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Law firms jostle in AI arms race”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
+      "hotnessScore": 134
     },
     {
       "id": "66c08f1312ee40a8e608c382a407bf7d",
@@ -106,15 +61,6 @@
       "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
       "source": "MIT Technology Review",
       "question": "围绕“The Download: An AI doomsday forecast and the end of gas stations”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
-    },
-    {
-      "id": "c0a23b2bd366e2db0dd1ed25c671c1b1",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review",
-      "question": "围绕“A landmark report forecast AI doom by 2030. We checked if it’s on track”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 72
     }
