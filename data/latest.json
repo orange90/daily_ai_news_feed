@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-15T20:01:16.764Z",
+  "generatedAt": "2026-12-16T12:05:14.226Z",
   "items": [
+    {
+      "id": "3c44b16098d22cd5fffb00cc4058f69d",
+      "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "source": "Hacker News · AI",
+      "question": "围绕“Rivian details Claude AI integration, Tesla-like driving technologies”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 456
+    },
+    {
+      "id": "74784048098a155927f72e85ca9e6a9c",
+      "title": "AI Streamers Neuro-Sama and Evil to Make Live Debut Dec. 19 in LA",
+      "url": "https://news.pollstar.com/2026/09/21/ai-streamers-neuro-sama-evil-to-make-live-debut-dec-19-in-la-exclusive/",
+      "source": "Hacker News · AI",
+      "question": "围绕“AI Streamers Neuro-Sama and Evil to Make Live Debut Dec. 19 in LA”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 440
+    },
+    {
+      "id": "ec62421ac8d8d06f78cc67b97f862894",
+      "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+      "url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
+      "source": "Hacker News · AI",
+      "question": "围绕“Cloudflare Announces $8.6B Agreement with Leading AI Company”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 433
+    },
+    {
+      "id": "cec7bd554710a221256f819f67bab719",
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "source": "MIT Technology Review",
+      "question": "围绕“Introducing AI @ Work”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 208
+    },
+    {
+      "id": "385a80191d18b1ee417e085737d8d367",
+      "title": "Burnham searches for consensus on UK’s G20 plan for AI guardrails",
+      "url": "https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Burnham searches for consensus on UK’s G20 plan for AI guardrails”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 202
+    },
     {
       "id": "bdc9431b6322f4f3083a8ba400f70169",
       "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
@@ -8,7 +53,7 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 211
+      "hotnessScore": 179
     },
     {
       "id": "4a1c52e7e516b5cc3ed3b69c53ed86c7",
@@ -17,16 +62,7 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 206
-    },
-    {
-      "id": "a79128300d32d9ad9739a1f5154a5d8a",
-      "title": "G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi",
-      "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 203
+      "hotnessScore": 174
     },
     {
       "id": "aaf81d734e1c614d1ad4948690e2beb2",
@@ -35,7 +71,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Burnham promises chip investment as part of AI plan”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 191
+      "hotnessScore": 159
     },
     {
       "id": "34b9d890029e076264e9e914bddb6c30",
@@ -44,7 +80,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“The people who really write the rules on AI”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 138
+      "hotnessScore": 106
     },
     {
       "id": "cf230ec3e0813203dd4ff544667b8065",
@@ -53,16 +89,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“SoftBank bet the house on AI. Now its gamble is under threat”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 134
-    },
-    {
-      "id": "66c08f1312ee40a8e608c382a407bf7d",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The Download: An AI doomsday forecast and the end of gas stations”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
+      "hotnessScore": 102
     }
   ]
 }
