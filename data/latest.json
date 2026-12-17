@@ -1,32 +1,68 @@
 {
-  "generatedAt": "2026-12-16T12:05:14.226Z",
+  "generatedAt": "2026-12-17T06:53:32.116Z",
   "items": [
     {
-      "id": "3c44b16098d22cd5fffb00cc4058f69d",
-      "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
-      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "id": "b6679590d94f7fc6b5168875606cf342",
+      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "source": "Hacker News · AI",
-      "question": "围绕“Rivian details Claude AI integration, Tesla-like driving technologies”需要重点关注哪些问题？",
+      "question": "围绕“Safe AI bill would make frontier open weight models infeasible [pdf]”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 456
+      "hotnessScore": 529
     },
     {
-      "id": "74784048098a155927f72e85ca9e6a9c",
-      "title": "AI Streamers Neuro-Sama and Evil to Make Live Debut Dec. 19 in LA",
-      "url": "https://news.pollstar.com/2026/09/21/ai-streamers-neuro-sama-evil-to-make-live-debut-dec-19-in-la-exclusive/",
+      "id": "0841dd20adacc45c323a5f08a94059f7",
+      "title": "Cloudflare signs $8.6B AI deal, raises revenue forecasts",
+      "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
       "source": "Hacker News · AI",
-      "question": "围绕“AI Streamers Neuro-Sama and Evil to Make Live Debut Dec. 19 in LA”需要重点关注哪些问题？",
+      "question": "围绕“Cloudflare signs $8.6B AI deal, raises revenue forecasts”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 440
+      "hotnessScore": 452
     },
     {
-      "id": "ec62421ac8d8d06f78cc67b97f862894",
-      "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
-      "url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
+      "id": "6d84f2abdda07da6a8faed76b67ae7a4",
+      "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
+      "url": "https://browsesafe.perplexity.ai/leaderboard/",
       "source": "Hacker News · AI",
-      "question": "围绕“Cloudflare Announces $8.6B Agreement with Leading AI Company”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 433
+      "hotnessScore": 442
+    },
+    {
+      "id": "9f43ff39f0304d3ff1c82e20a6a7304e",
+      "title": "Top Fed official warns of threat to financial stability from AI boom",
+      "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Top Fed official warns of threat to financial stability from AI boom”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 192
+    },
+    {
+      "id": "645688de6a08f5732c2fda1cd571830c",
+      "title": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+      "url": "https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Google agrees to allow schools to turn off AI features in $1bn US settlement”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 189
+    },
+    {
+      "id": "777271dd22801c4308c6c0ec8340b359",
+      "title": "AI and responsibility: who shoulders the burden?",
+      "url": "https://www.ft.com/content/44f5285e-5808-483a-b8f8-9fa50b637022",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“AI and responsibility: who shoulders the burden?”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 181
+    },
+    {
+      "id": "8171b31d325ff9373372d88c35f9ab59",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Technology Review",
+      "question": "围绕“The Download: The internet’s bot takeover and introducing AI @ Work”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 179
     },
     {
       "id": "cec7bd554710a221256f819f67bab719",
@@ -35,7 +71,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“Introducing AI @ Work”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 208
+      "hotnessScore": 170
     },
     {
       "id": "385a80191d18b1ee417e085737d8d367",
@@ -44,7 +80,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Burnham searches for consensus on UK’s G20 plan for AI guardrails”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 202
+      "hotnessScore": 164
     },
     {
       "id": "bdc9431b6322f4f3083a8ba400f70169",
@@ -53,7 +89,7 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 179
+      "hotnessScore": 142
     },
     {
       "id": "4a1c52e7e516b5cc3ed3b69c53ed86c7",
@@ -62,7 +98,7 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 174
+      "hotnessScore": 136
     },
     {
       "id": "aaf81d734e1c614d1ad4948690e2beb2",
@@ -71,25 +107,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Burnham promises chip investment as part of AI plan”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 159
-    },
-    {
-      "id": "34b9d890029e076264e9e914bddb6c30",
-      "title": "The people who really write the rules on AI",
-      "url": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“The people who really write the rules on AI”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 106
-    },
-    {
-      "id": "cf230ec3e0813203dd4ff544667b8065",
-      "title": "SoftBank bet the house on AI. Now its gamble is under threat",
-      "url": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“SoftBank bet the house on AI. Now its gamble is under threat”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 102
+      "hotnessScore": 122
     }
   ]
 }
