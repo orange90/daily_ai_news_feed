@@ -1,32 +1,41 @@
 {
-  "generatedAt": "2026-12-17T06:53:32.116Z",
+  "generatedAt": "2026-12-18T06:15:58.539Z",
   "items": [
     {
-      "id": "b6679590d94f7fc6b5168875606cf342",
-      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "id": "309f451e2830516a6cac9d5c9183beca",
+      "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
+      "url": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
       "source": "Hacker News · AI",
-      "question": "围绕“Safe AI bill would make frontier open weight models infeasible [pdf]”需要重点关注哪些问题？",
+      "question": "围绕“Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 529
+      "hotnessScore": 449
     },
     {
-      "id": "0841dd20adacc45c323a5f08a94059f7",
-      "title": "Cloudflare signs $8.6B AI deal, raises revenue forecasts",
-      "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+      "id": "7ec7d4251313e280177ca1f48d0e5dda",
+      "title": "Show HN: Postgres –> SQLite sync for local-first apps",
+      "url": "https://github.com/eddiew/warpsync",
       "source": "Hacker News · AI",
-      "question": "围绕“Cloudflare signs $8.6B AI deal, raises revenue forecasts”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: Postgres –> SQLite sync for local-first apps”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 452
+      "hotnessScore": 444
     },
     {
-      "id": "6d84f2abdda07da6a8faed76b67ae7a4",
-      "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
-      "url": "https://browsesafe.perplexity.ai/leaderboard/",
-      "source": "Hacker News · AI",
-      "question": "围绕“Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark”需要重点关注哪些问题？",
+      "id": "267bc999e52156179df55445a081d1be",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Technology Review",
+      "question": "围绕“The Download: AI’s year in 10 charts and China’s grip on rare earths”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 442
+      "hotnessScore": 182
+    },
+    {
+      "id": "a250f501147816b129d8312b8dd82c6f",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "question": "围绕“These 10 charts show what changed in AI in 2026”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 175
     },
     {
       "id": "9f43ff39f0304d3ff1c82e20a6a7304e",
@@ -35,7 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Top Fed official warns of threat to financial stability from AI boom”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 192
+      "hotnessScore": 146
     },
     {
       "id": "645688de6a08f5732c2fda1cd571830c",
@@ -44,16 +53,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Google agrees to allow schools to turn off AI features in $1bn US settlement”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 189
-    },
-    {
-      "id": "777271dd22801c4308c6c0ec8340b359",
-      "title": "AI and responsibility: who shoulders the burden?",
-      "url": "https://www.ft.com/content/44f5285e-5808-483a-b8f8-9fa50b637022",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“AI and responsibility: who shoulders the burden?”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 181
+      "hotnessScore": 143
     },
     {
       "id": "8171b31d325ff9373372d88c35f9ab59",
@@ -62,7 +62,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“The Download: The internet’s bot takeover and introducing AI @ Work”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 179
+      "hotnessScore": 132
     },
     {
       "id": "cec7bd554710a221256f819f67bab719",
@@ -71,16 +71,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“Introducing AI @ Work”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 170
-    },
-    {
-      "id": "385a80191d18b1ee417e085737d8d367",
-      "title": "Burnham searches for consensus on UK’s G20 plan for AI guardrails",
-      "url": "https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Burnham searches for consensus on UK’s G20 plan for AI guardrails”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 164
+      "hotnessScore": 123
     },
     {
       "id": "bdc9431b6322f4f3083a8ba400f70169",
@@ -89,7 +80,7 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 142
+      "hotnessScore": 112
     },
     {
       "id": "4a1c52e7e516b5cc3ed3b69c53ed86c7",
@@ -98,16 +89,7 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 136
-    },
-    {
-      "id": "aaf81d734e1c614d1ad4948690e2beb2",
-      "title": "Burnham promises chip investment as part of AI plan",
-      "url": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Burnham promises chip investment as part of AI plan”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 122
+      "hotnessScore": 112
     }
   ]
 }
