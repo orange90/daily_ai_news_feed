@@ -1,32 +1,23 @@
 {
-  "generatedAt": "2026-12-19T05:56:05.927Z",
+  "generatedAt": "2026-12-20T05:55:35.616Z",
   "items": [
     {
-      "id": "714d19faa0cd148ea76bc725564dd478",
-      "title": "Ask HN: Is someone monitoring if models start performing inception?",
-      "url": "https://news.ycombinator.com/item?id=50958836",
+      "id": "11bfad78aea74cce9bcc837a002b8760",
+      "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
+      "url": "https://news.ycombinator.com/item?id=50971229",
       "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: Is someone monitoring if models start performing inception?”需要重点关注哪些问题？",
+      "question": "围绕“Ask HN: How do you responsibly submit a paper co-written by AI?”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 438
+      "hotnessScore": 448
     },
     {
-      "id": "267bc999e52156179df55445a081d1be",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The Download: AI’s year in 10 charts and China’s grip on rare earths”需要重点关注哪些问题？",
+      "id": "328fb671b03aa27c5a542a516affe052",
+      "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+      "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“MoD to work with AI start-up to seek battlefield lessons from Ukraine”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 134
-    },
-    {
-      "id": "a250f501147816b129d8312b8dd82c6f",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review",
-      "question": "围绕“These 10 charts show what changed in AI in 2026”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 127
+      "hotnessScore": 210
     },
     {
       "id": "bdc9431b6322f4f3083a8ba400f70169",
@@ -38,13 +29,31 @@
       "hotnessScore": 112
     },
     {
+      "id": "267bc999e52156179df55445a081d1be",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Technology Review",
+      "question": "围绕“The Download: AI’s year in 10 charts and China’s grip on rare earths”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 86
+    },
+    {
+      "id": "a250f501147816b129d8312b8dd82c6f",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "question": "围绕“These 10 charts show what changed in AI in 2026”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 79
+    },
+    {
       "id": "8171b31d325ff9373372d88c35f9ab59",
       "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
       "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
       "source": "MIT Technology Review",
       "question": "围绕“The Download: The internet’s bot takeover and introducing AI @ Work”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 84
+      "hotnessScore": 68
     }
   ]
 }
