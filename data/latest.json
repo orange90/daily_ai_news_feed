@@ -1,23 +1,68 @@
 {
-  "generatedAt": "2026-12-21T06:54:30.311Z",
+  "generatedAt": "2026-12-22T07:19:00.720Z",
   "items": [
     {
-      "id": "836eaf214930ecb71dbc1e3264f2b22c",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "id": "dcd94c1a3e919cdc9a4cbba0f333151a",
+      "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
+      "url": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
       "source": "Hacker News · AI",
-      "question": "围绕“Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography”需要重点关注哪些问题？",
+      "question": "围绕“Zhenwu M890 – AI chip launched by Alibaba based on T-Head”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 1968
+      "hotnessScore": 461
     },
     {
-      "id": "a53a5b9a214f2c046bed9fef6b2a6b93",
-      "title": "Show HN: Open-source guardrails for AI coding agents",
-      "url": "https://github.com/sigmashakeinc/sigmashake",
+      "id": "239663addbd393b314c081f2186ec474",
+      "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
+      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
       "source": "Hacker News · AI",
-      "question": "围绕“Show HN: Open-source guardrails for AI coding agents”需要重点关注哪些问题？",
+      "question": "围绕“Anthropic AI R&D Risk Update: December 2026 [pdf]”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 464
+      "hotnessScore": 446
+    },
+    {
+      "id": "6a38e6d864bb420a6736151050c8e8f7",
+      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+      "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+      "source": "ZDNET · Artificial Intelligence",
+      "question": "围绕“More ChatGPT users can try Skydive AI agent for free, with some caveats”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 228
+    },
+    {
+      "id": "2c26137e3fa3be445f044f9218e982c9",
+      "title": "Anthropic expects self-improving AI to arrive by next summer",
+      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Anthropic expects self-improving AI to arrive by next summer”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 203
+    },
+    {
+      "id": "1885ed4f9a2f10898317beb263f26179",
+      "title": "Extremely sparse supervision in LLM post-training",
+      "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+      "source": "Amazon Science",
+      "question": "围绕“Extremely sparse supervision in LLM post-training”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 202
+    },
+    {
+      "id": "64a66166fc230ffedec1921b8af1a241",
+      "title": "Amazon Research Awards recipients announced",
+      "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+      "source": "Amazon Science",
+      "question": "围绕“Amazon Research Awards recipients announced”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 196
+    },
+    {
+      "id": "c584ebd15f248ad2076284a1cd509093",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "question": "围绕“Why biologists sense an AI reckoning ahead”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 192
     },
     {
       "id": "dbbebd1e53d182555ce130806f4abcd4",
@@ -26,7 +71,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Act now to avoid an AI sudden stop to the economy”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 212
+      "hotnessScore": 163
     },
     {
       "id": "328fb671b03aa27c5a542a516affe052",
@@ -35,16 +80,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“MoD to work with AI start-up to seek battlefield lessons from Ukraine”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 160
-    },
-    {
-      "id": "bdc9431b6322f4f3083a8ba400f70169",
-      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
-      "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
-      "source": "ZDNET · Artificial Intelligence",
-      "question": "围绕“Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 112
+      "hotnessScore": 111
     },
     {
       "id": "267bc999e52156179df55445a081d1be",
@@ -63,15 +99,6 @@
       "question": "围绕“These 10 charts show what changed in AI in 2026”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 72
-    },
-    {
-      "id": "8171b31d325ff9373372d88c35f9ab59",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The Download: The internet’s bot takeover and introducing AI @ Work”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 68
     }
   ]
 }
