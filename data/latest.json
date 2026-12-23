@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-22T07:19:00.720Z",
+  "generatedAt": "2026-12-23T06:54:00.426Z",
   "items": [
     {
-      "id": "dcd94c1a3e919cdc9a4cbba0f333151a",
-      "title": "Zhenwu M890 – AI chip launched by Alibaba based on T-Head",
-      "url": "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628",
+      "id": "369982aaedfa90c272e79ece042e9953",
+      "title": "Update: Google took down the blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "source": "Hacker News · AI",
-      "question": "围绕“Zhenwu M890 – AI chip launched by Alibaba based on T-Head”需要重点关注哪些问题？",
+      "question": "围绕“Update: Google took down the blog post on AI search and traffic declines”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 461
+      "hotnessScore": 478
     },
     {
-      "id": "239663addbd393b314c081f2186ec474",
-      "title": "Anthropic AI R&D Risk Update: December 2026 [pdf]",
-      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
-      "source": "Hacker News · AI",
-      "question": "围绕“Anthropic AI R&D Risk Update: December 2026 [pdf]”需要重点关注哪些问题？",
+      "id": "ea6f4af52ab8552569ba337c83c80845",
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "source": "Apple Machine Learning Research",
+      "question": "围绕“It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 446
+      "hotnessScore": 182
     },
     {
       "id": "6a38e6d864bb420a6736151050c8e8f7",
@@ -26,7 +26,16 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“More ChatGPT users can try Skydive AI agent for free, with some caveats”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 228
+      "hotnessScore": 180
+    },
+    {
+      "id": "3fde2adca2e5727b9033551b775c2088",
+      "title": "UK looks to allies to help build sovereign AI models",
+      "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“UK looks to allies to help build sovereign AI models”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 170
     },
     {
       "id": "2c26137e3fa3be445f044f9218e982c9",
@@ -35,7 +44,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Anthropic expects self-improving AI to arrive by next summer”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 203
+      "hotnessScore": 167
     },
     {
       "id": "1885ed4f9a2f10898317beb263f26179",
@@ -44,7 +53,7 @@
       "source": "Amazon Science",
       "question": "围绕“Extremely sparse supervision in LLM post-training”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 202
+      "hotnessScore": 154
     },
     {
       "id": "64a66166fc230ffedec1921b8af1a241",
@@ -53,7 +62,7 @@
       "source": "Amazon Science",
       "question": "围绕“Amazon Research Awards recipients announced”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 196
+      "hotnessScore": 149
     },
     {
       "id": "c584ebd15f248ad2076284a1cd509093",
@@ -62,7 +71,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“Why biologists sense an AI reckoning ahead”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 192
+      "hotnessScore": 145
     },
     {
       "id": "dbbebd1e53d182555ce130806f4abcd4",
@@ -71,7 +80,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Act now to avoid an AI sudden stop to the economy”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 163
+      "hotnessScore": 116
     },
     {
       "id": "328fb671b03aa27c5a542a516affe052",
@@ -80,25 +89,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“MoD to work with AI start-up to seek battlefield lessons from Ukraine”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 111
-    },
-    {
-      "id": "267bc999e52156179df55445a081d1be",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "source": "MIT Technology Review",
-      "question": "围绕“The Download: AI’s year in 10 charts and China’s grip on rare earths”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
-    },
-    {
-      "id": "a250f501147816b129d8312b8dd82c6f",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review",
-      "question": "围绕“These 10 charts show what changed in AI in 2026”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
+      "hotnessScore": 68
     }
   ]
 }
