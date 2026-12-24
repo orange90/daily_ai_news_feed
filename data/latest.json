@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-23T06:54:00.426Z",
+  "generatedAt": "2026-12-24T07:02:15.571Z",
   "items": [
     {
-      "id": "369982aaedfa90c272e79ece042e9953",
-      "title": "Update: Google took down the blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "id": "2dca8ad52e7f1caf27826055512e3908",
+      "title": "Year end perspective: What does HN think of AI and Consequences?",
+      "url": "https://news.ycombinator.com/item?id=51032387",
       "source": "Hacker News · AI",
-      "question": "围绕“Update: Google took down the blog post on AI search and traffic declines”需要重点关注哪些问题？",
+      "question": "围绕“Year end perspective: What does HN think of AI and Consequences?”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 478
+      "hotnessScore": 456
+    },
+    {
+      "id": "a24efb80dbdca5b01d6f03667579f861",
+      "title": "Show HN: AI Content Studio – open-source, looking for partners/developers",
+      "url": "https://github.com/naqashafzal/AI-Content-Studio",
+      "source": "Hacker News · AI",
+      "question": "围绕“Show HN: AI Content Studio – open-source, looking for partners/developers”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 441
+    },
+    {
+      "id": "9f5f3fe20f24ad3ee172b6def9fb67b8",
+      "title": "The new AI hacking tools that are accelerating cyber attacks",
+      "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“The new AI hacking tools that are accelerating cyber attacks”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 184
     },
     {
       "id": "ea6f4af52ab8552569ba337c83c80845",
@@ -17,7 +35,7 @@
       "source": "Apple Machine Learning Research",
       "question": "围绕“It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 182
+      "hotnessScore": 134
     },
     {
       "id": "6a38e6d864bb420a6736151050c8e8f7",
@@ -26,7 +44,7 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“More ChatGPT users can try Skydive AI agent for free, with some caveats”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 180
+      "hotnessScore": 132
     },
     {
       "id": "3fde2adca2e5727b9033551b775c2088",
@@ -35,7 +53,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“UK looks to allies to help build sovereign AI models”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 170
+      "hotnessScore": 122
     },
     {
       "id": "2c26137e3fa3be445f044f9218e982c9",
@@ -44,7 +62,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Anthropic expects self-improving AI to arrive by next summer”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 167
+      "hotnessScore": 119
     },
     {
       "id": "1885ed4f9a2f10898317beb263f26179",
@@ -53,7 +71,7 @@
       "source": "Amazon Science",
       "question": "围绕“Extremely sparse supervision in LLM post-training”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 154
+      "hotnessScore": 106
     },
     {
       "id": "64a66166fc230ffedec1921b8af1a241",
@@ -62,7 +80,7 @@
       "source": "Amazon Science",
       "question": "围绕“Amazon Research Awards recipients announced”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 149
+      "hotnessScore": 101
     },
     {
       "id": "c584ebd15f248ad2076284a1cd509093",
@@ -71,7 +89,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“Why biologists sense an AI reckoning ahead”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 145
+      "hotnessScore": 97
     },
     {
       "id": "dbbebd1e53d182555ce130806f4abcd4",
@@ -80,16 +98,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Act now to avoid an AI sudden stop to the economy”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 116
-    },
-    {
-      "id": "328fb671b03aa27c5a542a516affe052",
-      "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
-      "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“MoD to work with AI start-up to seek battlefield lessons from Ukraine”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 68
+      "hotnessScore": 72
     }
   ]
 }
