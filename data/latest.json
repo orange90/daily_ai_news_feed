@@ -1,23 +1,14 @@
 {
-  "generatedAt": "2026-12-24T07:02:15.571Z",
+  "generatedAt": "2026-12-25T07:25:00.208Z",
   "items": [
     {
-      "id": "2dca8ad52e7f1caf27826055512e3908",
-      "title": "Year end perspective: What does HN think of AI and Consequences?",
-      "url": "https://news.ycombinator.com/item?id=51032387",
+      "id": "2221e5c085ccb3d047af8551c03c0e5c",
+      "title": "AITA – AI Tax Act",
+      "url": "https://news.ycombinator.com/item?id=51046028",
       "source": "Hacker News · AI",
-      "question": "围绕“Year end perspective: What does HN think of AI and Consequences?”需要重点关注哪些问题？",
+      "question": "围绕“AITA – AI Tax Act”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 456
-    },
-    {
-      "id": "a24efb80dbdca5b01d6f03667579f861",
-      "title": "Show HN: AI Content Studio – open-source, looking for partners/developers",
-      "url": "https://github.com/naqashafzal/AI-Content-Studio",
-      "source": "Hacker News · AI",
-      "question": "围绕“Show HN: AI Content Studio – open-source, looking for partners/developers”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 441
+      "hotnessScore": 452
     },
     {
       "id": "9f5f3fe20f24ad3ee172b6def9fb67b8",
@@ -26,16 +17,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“The new AI hacking tools that are accelerating cyber attacks”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 184
-    },
-    {
-      "id": "ea6f4af52ab8552569ba337c83c80845",
-      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
-      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
-      "source": "Apple Machine Learning Research",
-      "question": "围绕“It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 134
+      "hotnessScore": 136
     },
     {
       "id": "6a38e6d864bb420a6736151050c8e8f7",
@@ -44,25 +26,16 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“More ChatGPT users can try Skydive AI agent for free, with some caveats”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 132
+      "hotnessScore": 112
     },
     {
-      "id": "3fde2adca2e5727b9033551b775c2088",
-      "title": "UK looks to allies to help build sovereign AI models",
-      "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“UK looks to allies to help build sovereign AI models”需要重点关注哪些问题？",
+      "id": "ea6f4af52ab8552569ba337c83c80845",
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "source": "Apple Machine Learning Research",
+      "question": "围绕“It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 122
-    },
-    {
-      "id": "2c26137e3fa3be445f044f9218e982c9",
-      "title": "Anthropic expects self-improving AI to arrive by next summer",
-      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Anthropic expects self-improving AI to arrive by next summer”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 119
+      "hotnessScore": 100
     },
     {
       "id": "1885ed4f9a2f10898317beb263f26179",
@@ -71,7 +44,7 @@
       "source": "Amazon Science",
       "question": "围绕“Extremely sparse supervision in LLM post-training”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 106
+      "hotnessScore": 82
     },
     {
       "id": "64a66166fc230ffedec1921b8af1a241",
@@ -80,7 +53,16 @@
       "source": "Amazon Science",
       "question": "围绕“Amazon Research Awards recipients announced”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 101
+      "hotnessScore": 78
+    },
+    {
+      "id": "3fde2adca2e5727b9033551b775c2088",
+      "title": "UK looks to allies to help build sovereign AI models",
+      "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“UK looks to allies to help build sovereign AI models”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 73
     },
     {
       "id": "c584ebd15f248ad2076284a1cd509093",
@@ -89,16 +71,16 @@
       "source": "MIT Technology Review",
       "question": "围绕“Why biologists sense an AI reckoning ahead”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 97
+      "hotnessScore": 72
     },
     {
-      "id": "dbbebd1e53d182555ce130806f4abcd4",
-      "title": "Act now to avoid an AI sudden stop to the economy",
-      "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+      "id": "2c26137e3fa3be445f044f9218e982c9",
+      "title": "Anthropic expects self-improving AI to arrive by next summer",
+      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
       "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Act now to avoid an AI sudden stop to the economy”需要重点关注哪些问题？",
+      "question": "围绕“Anthropic expects self-improving AI to arrive by next summer”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
+      "hotnessScore": 70
     }
   ]
 }
