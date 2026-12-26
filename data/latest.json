@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-12-25T07:25:00.208Z",
+  "generatedAt": "2026-12-26T06:59:44.652Z",
   "items": [
-    {
-      "id": "2221e5c085ccb3d047af8551c03c0e5c",
-      "title": "AITA – AI Tax Act",
-      "url": "https://news.ycombinator.com/item?id=51046028",
-      "source": "Hacker News · AI",
-      "question": "围绕“AITA – AI Tax Act”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 452
-    },
-    {
-      "id": "9f5f3fe20f24ad3ee172b6def9fb67b8",
-      "title": "The new AI hacking tools that are accelerating cyber attacks",
-      "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“The new AI hacking tools that are accelerating cyber attacks”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 136
-    },
     {
       "id": "6a38e6d864bb420a6736151050c8e8f7",
       "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
@@ -36,6 +18,15 @@
       "question": "围绕“It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 100
+    },
+    {
+      "id": "9f5f3fe20f24ad3ee172b6def9fb67b8",
+      "title": "The new AI hacking tools that are accelerating cyber attacks",
+      "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“The new AI hacking tools that are accelerating cyber attacks”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 89
     },
     {
       "id": "1885ed4f9a2f10898317beb263f26179",
@@ -62,16 +53,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“UK looks to allies to help build sovereign AI models”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 73
-    },
-    {
-      "id": "c584ebd15f248ad2076284a1cd509093",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review",
-      "question": "围绕“Why biologists sense an AI reckoning ahead”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
+      "hotnessScore": 68
     },
     {
       "id": "2c26137e3fa3be445f044f9218e982c9",
@@ -80,7 +62,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“Anthropic expects self-improving AI to arrive by next summer”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 70
+      "hotnessScore": 64
     }
   ]
 }
