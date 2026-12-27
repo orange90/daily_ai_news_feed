@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-26T06:59:44.652Z",
+  "generatedAt": "2026-12-27T06:52:41.271Z",
   "items": [
+    {
+      "id": "2ae2960b38798abb4d362d64de40240f",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News · AI",
+      "question": "围绕“US bill would require identity checks to download certain AI models”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 796
+    },
+    {
+      "id": "b4958326ca2ca8f2c0f0fa3fed1dcca3",
+      "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "Hacker News · AI",
+      "question": "围绕“Amazon strikes AI deal with Instinct, ending ban on outside bots”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 445
+    },
     {
       "id": "6a38e6d864bb420a6736151050c8e8f7",
       "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
@@ -20,15 +38,6 @@
       "hotnessScore": 100
     },
     {
-      "id": "9f5f3fe20f24ad3ee172b6def9fb67b8",
-      "title": "The new AI hacking tools that are accelerating cyber attacks",
-      "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“The new AI hacking tools that are accelerating cyber attacks”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 89
-    },
-    {
       "id": "1885ed4f9a2f10898317beb263f26179",
       "title": "Extremely sparse supervision in LLM post-training",
       "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
@@ -45,6 +54,15 @@
       "question": "围绕“Amazon Research Awards recipients announced”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 78
+    },
+    {
+      "id": "9f5f3fe20f24ad3ee172b6def9fb67b8",
+      "title": "The new AI hacking tools that are accelerating cyber attacks",
+      "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“The new AI hacking tools that are accelerating cyber attacks”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 72
     },
     {
       "id": "3fde2adca2e5727b9033551b775c2088",
