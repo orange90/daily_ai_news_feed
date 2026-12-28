@@ -1,23 +1,59 @@
 {
-  "generatedAt": "2026-12-27T06:52:41.271Z",
+  "generatedAt": "2026-12-28T07:44:24.436Z",
   "items": [
     {
-      "id": "2ae2960b38798abb4d362d64de40240f",
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "id": "b5ae21014b55d7723e99d19ab02e417f",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "url": "https://chord.xerus.ai",
       "source": "Hacker News · AI",
-      "question": "围绕“US bill would require identity checks to download certain AI models”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: Multiplayer ADE for Teams Alignment”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 796
+      "hotnessScore": 482
     },
     {
-      "id": "b4958326ca2ca8f2c0f0fa3fed1dcca3",
-      "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "id": "9d9cfad56f607dc890e7d6b344576bab",
+      "title": "Ask HN: What does AI 2.0 look like?",
+      "url": "https://news.ycombinator.com/item?id=51082303",
       "source": "Hacker News · AI",
-      "question": "围绕“Amazon strikes AI deal with Instinct, ending ban on outside bots”需要重点关注哪些问题？",
+      "question": "围绕“Ask HN: What does AI 2.0 look like?”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 445
+      "hotnessScore": 474
+    },
+    {
+      "id": "ec383ec16cf85565aa3252067ab3228d",
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "source": "Hacker News · AI",
+      "question": "围绕“Trump will not sign China AI chip bill but will let it become law”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 465
+    },
+    {
+      "id": "a6917c0bfaa26ef782158aea5a98d435",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+      "source": "Hacker News · AI",
+      "question": "围绕“Trump says he will not sign bill that puts tight limits on AI chip exports”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 460
+    },
+    {
+      "id": "25c257f58ee8c1021f7db886e33889c6",
+      "title": "Ask HN: Is there a GPL for AI training data?",
+      "url": "https://news.ycombinator.com/item?id=51081658",
+      "source": "Hacker News · AI",
+      "question": "围绕“Ask HN: Is there a GPL for AI training data?”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 455
+    },
+    {
+      "id": "90e6cc01eba9f49716f698efa0b28d4b",
+      "title": "AI Stock Investment Scouts",
+      "url": "https://deltaduck.club/scouts",
+      "source": "Hacker News · AI",
+      "question": "围绕“AI Stock Investment Scouts”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 442
     },
     {
       "id": "6a38e6d864bb420a6736151050c8e8f7",
@@ -63,24 +99,6 @@
       "question": "围绕“The new AI hacking tools that are accelerating cyber attacks”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
       "hotnessScore": 72
-    },
-    {
-      "id": "3fde2adca2e5727b9033551b775c2088",
-      "title": "UK looks to allies to help build sovereign AI models",
-      "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“UK looks to allies to help build sovereign AI models”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 68
-    },
-    {
-      "id": "2c26137e3fa3be445f044f9218e982c9",
-      "title": "Anthropic expects self-improving AI to arrive by next summer",
-      "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Anthropic expects self-improving AI to arrive by next summer”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 64
     }
   ]
 }
