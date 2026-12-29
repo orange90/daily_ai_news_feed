@@ -1,95 +1,32 @@
 {
-  "generatedAt": "2026-12-28T07:44:24.436Z",
+  "generatedAt": "2026-12-29T07:54:36.065Z",
   "items": [
     {
-      "id": "b5ae21014b55d7723e99d19ab02e417f",
-      "title": "Show HN: Multiplayer ADE for Teams Alignment",
-      "url": "https://chord.xerus.ai",
+      "id": "e29f627b467c6cd0162113b26eb09397",
+      "title": "I built 18 apps and have no idea what to do with them",
+      "url": "https://news.ycombinator.com/item?id=51098915",
       "source": "Hacker News · AI",
-      "question": "围绕“Show HN: Multiplayer ADE for Teams Alignment”需要重点关注哪些问题？",
+      "question": "围绕“I built 18 apps and have no idea what to do with them”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 482
+      "hotnessScore": 454
     },
     {
-      "id": "9d9cfad56f607dc890e7d6b344576bab",
-      "title": "Ask HN: What does AI 2.0 look like?",
-      "url": "https://news.ycombinator.com/item?id=51082303",
+      "id": "3b7d4188c4bc86215d252433dcf3562a",
+      "title": "Most $100M+ funding rounds in 2026 didn't go to AI, but most of the money did",
+      "url": "https://datahyena.com/research/ai-share-of-big-rounds-2026/",
       "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: What does AI 2.0 look like?”需要重点关注哪些问题？",
+      "question": "围绕“Most $100M+ funding rounds in 2026 didn't go to AI, but most of the money did”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 474
+      "hotnessScore": 447
     },
     {
-      "id": "ec383ec16cf85565aa3252067ab3228d",
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-      "source": "Hacker News · AI",
-      "question": "围绕“Trump will not sign China AI chip bill but will let it become law”需要重点关注哪些问题？",
+      "id": "95cc85fed346890259e19b47eb5ddc37",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "source": "CNBC · Technology",
+      "question": "围绕“From AI bets to oil shocks: Turbulent 2026 in six charts”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 465
-    },
-    {
-      "id": "a6917c0bfaa26ef782158aea5a98d435",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-      "source": "Hacker News · AI",
-      "question": "围绕“Trump says he will not sign bill that puts tight limits on AI chip exports”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 460
-    },
-    {
-      "id": "25c257f58ee8c1021f7db886e33889c6",
-      "title": "Ask HN: Is there a GPL for AI training data?",
-      "url": "https://news.ycombinator.com/item?id=51081658",
-      "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: Is there a GPL for AI training data?”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 455
-    },
-    {
-      "id": "90e6cc01eba9f49716f698efa0b28d4b",
-      "title": "AI Stock Investment Scouts",
-      "url": "https://deltaduck.club/scouts",
-      "source": "Hacker News · AI",
-      "question": "围绕“AI Stock Investment Scouts”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 442
-    },
-    {
-      "id": "6a38e6d864bb420a6736151050c8e8f7",
-      "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
-      "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
-      "source": "ZDNET · Artificial Intelligence",
-      "question": "围绕“More ChatGPT users can try Skydive AI agent for free, with some caveats”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 112
-    },
-    {
-      "id": "ea6f4af52ab8552569ba337c83c80845",
-      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
-      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
-      "source": "Apple Machine Learning Research",
-      "question": "围绕“It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 100
-    },
-    {
-      "id": "1885ed4f9a2f10898317beb263f26179",
-      "title": "Extremely sparse supervision in LLM post-training",
-      "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
-      "source": "Amazon Science",
-      "question": "围绕“Extremely sparse supervision in LLM post-training”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 82
-    },
-    {
-      "id": "64a66166fc230ffedec1921b8af1a241",
-      "title": "Amazon Research Awards recipients announced",
-      "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
-      "source": "Amazon Science",
-      "question": "围绕“Amazon Research Awards recipients announced”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 78
+      "hotnessScore": 177
     },
     {
       "id": "9f5f3fe20f24ad3ee172b6def9fb67b8",
