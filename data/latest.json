@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-29T07:54:36.065Z",
+  "generatedAt": "2026-12-30T07:38:04.925Z",
   "items": [
     {
-      "id": "e29f627b467c6cd0162113b26eb09397",
-      "title": "I built 18 apps and have no idea what to do with them",
-      "url": "https://news.ycombinator.com/item?id=51098915",
+      "id": "004c4d53cb86b194cdfab7821f1ddbc1",
+      "title": "Ask HN: Is there a recent surge in heuristic/scam AV detections in .pdf files?",
+      "url": "https://news.ycombinator.com/item?id=51111996",
       "source": "Hacker News · AI",
-      "question": "围绕“I built 18 apps and have no idea what to do with them”需要重点关注哪些问题？",
+      "question": "围绕“Ask HN: Is there a recent surge in heuristic/scam AV detections in .pdf files?”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 454
+      "hotnessScore": 443
     },
     {
-      "id": "3b7d4188c4bc86215d252433dcf3562a",
-      "title": "Most $100M+ funding rounds in 2026 didn't go to AI, but most of the money did",
-      "url": "https://datahyena.com/research/ai-share-of-big-rounds-2026/",
-      "source": "Hacker News · AI",
-      "question": "围绕“Most $100M+ funding rounds in 2026 didn't go to AI, but most of the money did”需要重点关注哪些问题？",
+      "id": "0a2d323f01803ea19873637a8253d2e9",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "question": "围绕“Four predictions for cybersecurity in 2027”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 447
+      "hotnessScore": 165
     },
     {
       "id": "95cc85fed346890259e19b47eb5ddc37",
@@ -26,16 +26,7 @@
       "source": "CNBC · Technology",
       "question": "围绕“From AI bets to oil shocks: Turbulent 2026 in six charts”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 177
-    },
-    {
-      "id": "9f5f3fe20f24ad3ee172b6def9fb67b8",
-      "title": "The new AI hacking tools that are accelerating cyber attacks",
-      "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
-      "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“The new AI hacking tools that are accelerating cyber attacks”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 72
+      "hotnessScore": 130
     }
   ]
 }
