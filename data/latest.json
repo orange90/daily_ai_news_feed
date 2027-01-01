@@ -1,32 +1,59 @@
 {
-  "generatedAt": "2026-12-31T07:43:06.690Z",
+  "generatedAt": "2027-01-01T07:53:19.337Z",
   "items": [
     {
-      "id": "99a1c8279cbca1357f5d99a1a748d80d",
-      "title": "Ask HN: What's your moat when OpenAI or Anthropic builds your core feature?",
-      "url": "https://news.ycombinator.com/item?id=51129752",
+      "id": "9d95d89b1ca50b6d6da16ba356b1757a",
+      "title": "Show HN: AI-bill-to-focus – AI provider bills to FinOps FOCUS CSV, locally",
+      "url": "https://github.com/cognocient-ai/ai-bill-to-focus",
       "source": "Hacker News · AI",
-      "question": "围绕“Ask HN: What's your moat when OpenAI or Anthropic builds your core feature?”需要重点关注哪些问题？",
+      "question": "围绕“Show HN: AI-bill-to-focus – AI provider bills to FinOps FOCUS CSV, locally”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 455
+      "hotnessScore": 457
     },
     {
-      "id": "1dd3d101e4e116468bf9469495ad6922",
-      "title": "OpenFactory by Agently: the open standard for AI factories",
-      "url": "https://openfactory.agently.dev/",
+      "id": "54880f80aa90a2fa1d89d42200c4db00",
+      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+      "url": "https://news.ycombinator.com/item?id=51143616",
       "source": "Hacker News · AI",
-      "question": "围绕“OpenFactory by Agently: the open standard for AI factories”需要重点关注哪些问题？",
+      "question": "围绕“Open AI rejected a review of changes to my Pinetime (open source watch)”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 451
+      "hotnessScore": 454
     },
     {
-      "id": "20efbfc0c15fa245e28a731da1ab4a82",
-      "title": "South Korea approves funding for public-private frontier AI company",
-      "url": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653",
+      "id": "3fef2b68b4fb73363e17602c7af04563",
+      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, invest $8B",
+      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
       "source": "Hacker News · AI",
-      "question": "围绕“South Korea approves funding for public-private frontier AI company”需要重点关注哪些问题？",
+      "question": "围绕“Xcel Energy signs AI data-center power deal with hyperscaler, invest $8B”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 447
+      "hotnessScore": 438
+    },
+    {
+      "id": "a98a8c260db2c7d617cc7b9f54e1d6e3",
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "source": "ZDNET · Artificial Intelligence",
+      "question": "围绕“New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 228
+    },
+    {
+      "id": "48b5ec8d5a7b59c35c886a71cb44def5",
+      "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+      "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Major economies set to withstand AI jobs disruption in 2027, FT poll finds”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 206
+    },
+    {
+      "id": "c6929ed223d6e09a0e6c7a7511ab720a",
+      "title": "UN tax chief pushes for global deal on digital services",
+      "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“UN tax chief pushes for global deal on digital services”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 206
     },
     {
       "id": "1848af995cc1fabd5429e39295eb01ef",
@@ -35,7 +62,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“2027 will be the year of the AI gadget”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 211
+      "hotnessScore": 162
     },
     {
       "id": "448f15b5a678a0e26bae5e0c5f16c1ec",
@@ -44,7 +71,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“US urges companies to accelerate efforts to upgrade encryption”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 189
+      "hotnessScore": 141
     },
     {
       "id": "0a2d323f01803ea19873637a8253d2e9",
@@ -53,7 +80,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“Four predictions for cybersecurity in 2027”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 117
+      "hotnessScore": 68
     },
     {
       "id": "95cc85fed346890259e19b47eb5ddc37",
@@ -62,7 +89,7 @@
       "source": "CNBC · Technology",
       "question": "围绕“From AI bets to oil shocks: Turbulent 2026 in six charts”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 82
+      "hotnessScore": 62
     }
   ]
 }
