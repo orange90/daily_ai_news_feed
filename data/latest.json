@@ -1,32 +1,23 @@
 {
-  "generatedAt": "2027-01-01T07:53:19.337Z",
+  "generatedAt": "2027-01-02T07:31:27.461Z",
   "items": [
     {
-      "id": "9d95d89b1ca50b6d6da16ba356b1757a",
-      "title": "Show HN: AI-bill-to-focus – AI provider bills to FinOps FOCUS CSV, locally",
-      "url": "https://github.com/cognocient-ai/ai-bill-to-focus",
+      "id": "4d5d299d51aebd1168bcab2fae526576",
+      "title": "My framework for AI-free game dev",
+      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/#fnref:1",
       "source": "Hacker News · AI",
-      "question": "围绕“Show HN: AI-bill-to-focus – AI provider bills to FinOps FOCUS CSV, locally”需要重点关注哪些问题？",
+      "question": "围绕“My framework for AI-free game dev”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 457
+      "hotnessScore": 455
     },
     {
-      "id": "54880f80aa90a2fa1d89d42200c4db00",
-      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-      "url": "https://news.ycombinator.com/item?id=51143616",
-      "source": "Hacker News · AI",
-      "question": "围绕“Open AI rejected a review of changes to my Pinetime (open source watch)”需要重点关注哪些问题？",
+      "id": "06c03f0c68734c14f4359cd80c969bd8",
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“Brussels set to shake up EU copyright laws for the age of AI”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 454
-    },
-    {
-      "id": "3fef2b68b4fb73363e17602c7af04563",
-      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, invest $8B",
-      "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/",
-      "source": "Hacker News · AI",
-      "question": "围绕“Xcel Energy signs AI data-center power deal with hyperscaler, invest $8B”需要重点关注哪些问题？",
-      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 438
+      "hotnessScore": 207
     },
     {
       "id": "a98a8c260db2c7d617cc7b9f54e1d6e3",
@@ -35,16 +26,25 @@
       "source": "ZDNET · Artificial Intelligence",
       "question": "围绕“New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 228
+      "hotnessScore": 181
+    },
+    {
+      "id": "c31c34f93a8a32b30ee1f512f71ae4a3",
+      "title": "China calls on AI developers to ‘control extreme risks’",
+      "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+      "source": "Financial Times · Artificial Intelligence",
+      "question": "围绕“China calls on AI developers to ‘control extreme risks’”需要重点关注哪些问题？",
+      "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
+      "hotnessScore": 172
     },
     {
       "id": "48b5ec8d5a7b59c35c886a71cb44def5",
-      "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+      "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
       "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
       "source": "Financial Times · Artificial Intelligence",
-      "question": "围绕“Major economies set to withstand AI jobs disruption in 2027, FT poll finds”需要重点关注哪些问题？",
+      "question": "围绕“Big economies set to withstand AI jobs disruption in 2027, FT poll finds”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 206
+      "hotnessScore": 159
     },
     {
       "id": "c6929ed223d6e09a0e6c7a7511ab720a",
@@ -53,7 +53,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“UN tax chief pushes for global deal on digital services”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 206
+      "hotnessScore": 159
     },
     {
       "id": "1848af995cc1fabd5429e39295eb01ef",
@@ -62,7 +62,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“2027 will be the year of the AI gadget”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 162
+      "hotnessScore": 115
     },
     {
       "id": "448f15b5a678a0e26bae5e0c5f16c1ec",
@@ -71,7 +71,7 @@
       "source": "Financial Times · Artificial Intelligence",
       "question": "围绕“US urges companies to accelerate efforts to upgrade encryption”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 141
+      "hotnessScore": 94
     },
     {
       "id": "0a2d323f01803ea19873637a8253d2e9",
@@ -80,7 +80,7 @@
       "source": "MIT Technology Review",
       "question": "围绕“Four predictions for cybersecurity in 2027”需要重点关注哪些问题？",
       "answer": "（调用 DeepSeek 失败，已记录日志，请稍后重试）",
-      "hotnessScore": 68
+      "hotnessScore": 64
     },
     {
       "id": "95cc85fed346890259e19b47eb5ddc37",
